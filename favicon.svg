@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#1a110c"/>
+  <!-- hat body, flopping over to the right -->
+  <path d="M13 44 C15 28 22 15 34 12 C43 10 50 15 52 25 C53 30 52 34 50 37 C48 30 45 24 40 23 C42 30 45 37 49 44 Z" fill="#c6372b"/>
+  <!-- shading fold -->
+  <path d="M40 23 C42 30 45 37 49 44 L43 44 C41 37 39 30 40 23 Z" fill="#9e2a20"/>
+  <!-- pom-pom -->
+  <circle cx="50" cy="39" r="6" fill="#fdf5e6"/>
+  <!-- fur brim -->
+  <rect x="9" y="42" width="44" height="11" rx="5.5" fill="#fdf5e6"/>
+  <rect x="9" y="49" width="44" height="4" rx="2" fill="#ead9bd"/>
+</svg>
